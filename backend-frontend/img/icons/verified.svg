@@ -1,0 +1,7 @@
+<!--?xml version="1.0" encoding="UTF-8"?-->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="32" height="32" fill="currentColor">
+  <!-- Circle badge -->
+  <circle cx="16" cy="16" r="14" stroke="currentColor" stroke-width="2" fill="none"></circle>
+  <!-- Check mark -->
+  <path d="M10 16l4 4 8-8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+</svg>
